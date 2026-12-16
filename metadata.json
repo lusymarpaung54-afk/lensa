@@ -1,0 +1,6 @@
+{
+  "name": "Lensa Ruang — Pameran Foto Kontemporer",
+  "description": "Platform pameran fotografi kuratorial bergaya Instagram dengan galeri grid, sorotan pameran, metadata EXIF, dan interaksi pengunjung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
